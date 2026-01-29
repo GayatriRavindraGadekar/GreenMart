@@ -1,0 +1,685 @@
+.nav-item{
+     margin-right: 20px;
+      font-size: 20px; 
+      font-weight:bold;
+     
+}
+.nav-item a{
+    color: rgb(53, 255, 53);
+}
+.topbar{
+    background-color: rgb(19, 92, 19);
+}
+.topbar p{
+    color: rgb(255, 255, 255);
+    padding-top: 20px;
+    font-size: 18px;
+}
+.ico{
+    margin-left: 200px;
+    
+}
+.carousel-caption{
+top:50%;
+transform:translateY(-50%);
+bottom:auto;
+text-align: center;
+}
+.carousel-caption h1,.carousel-caption p,.carousel-caption a{
+  text-align: center;
+}
+.carousel-caption p{
+    font-size: 20px;
+}
+.carousel-item img{
+    height: 650px;
+    object-fit:cover
+}
+.content{
+    font-size: 18px;
+}
+.features-section {
+  padding: 40px 0;
+  background: #f5f5f5;
+  
+}
+
+.feature-box {
+  border: 2px solid #1b5e20;
+  padding: 40px 25px;
+  background: #fff;
+  height: 90%;
+  gap:15px
+}
+
+/* ICON CIRCLE */
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  background: #eee;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  line-height: 80px;
+}
+
+.icon-circle i {
+  font-size: 32px;
+  color: #1b5e20;
+}
+
+/* TEXT */
+.feature-box h4 {
+  color: #1b5e20;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.feature-box p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+/* SECTION BACKGROUND */
+.deals-section {
+  background: #f5f6f7;
+  padding: 80px 0;
+  margin-top: -90px;
+}
+
+/* HEADING */
+.deal-small {
+  color: orange;
+  font-family: cursive;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.deals-section h2 {
+  color: #1b5e20;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+/* DEAL BOX */
+.deal-box {
+  position: relative;
+  min-height: 260px;
+  border-radius: 10px;
+  padding: 50px;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+/* BACKGROUND IMAGES */
+.deal-fruits {
+  background-image:url("https://greenmart.asdesignsgalaxy.com/assets/images/Offers/Offer-1.jpg");
+ 
+}
+
+.deal-veg {
+  background-image:url("https://greenmart.asdesignsgalaxy.com/assets/images/Offers/Offer-2.jpg") ;
+}
+
+/* TEXT INSIDE BOX */
+.offer-text {
+  font-size: 22px;
+  font-family: cursive;
+  margin-bottom: 15px;
+}
+
+.deal-box h3 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.deal-box .btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 6px;
+}
+.offer-card {
+  height:auto;
+  border-radius: 16px;
+  color: white;
+  padding: 30px;
+  background-size: cover;
+  background-position: center;
+  margin-top: 0;
+  min-height: 250px;
+}
+
+.offer-card h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 15px 0 20px;
+}
+
+.offer-tag {
+  font-style: italic;
+  font-size: 14px;
+}
+
+.offer1 {
+  background-image: url("https://greenmart.asdesignsgalaxy.com/assets/images/Offers/Offer-3.jpg");
+}
+
+.offer2 {
+  background-image: url("https://greenmart.asdesignsgalaxy.com/assets/images/Offers/Offer-4.jpg");
+}
+
+.offer3 {
+  background-image: url("https://greenmart.asdesignsgalaxy.com/assets/images/Offers/Offer-5.jpg");
+}
+
+.btn-warning {
+  background: orange;
+  border: none;
+  padding: 10px 22px;
+  font-weight: 600;
+}
+.stats-bg {
+  background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+              url("https://greenmart.asdesignsgalaxy.com/assets/images/Background/Counter.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.category-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+  cursor: grab;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+.category-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.category-card span {
+  color: #e07a3f;
+  font-size: 14px;
+}
+
+/* Swiper spacing */
+.swiper-slide {
+  width: auto;
+}
+.card {
+  padding: 12px !important;
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+}
+
+.card-body {
+  margin-top: 8px !important;
+  padding: 0 !important;
+}
+
+h6 {
+  margin-bottom: 4px;
+}
+.product{
+  margin-top:-50px;
+}
+.card_blog img {
+  height: 170px;
+  width: 170px;
+  object-fit: cover;
+}
+
+.badge {
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.btn-warning {
+  background: #ff8c00;
+  border: none;
+}
+.cosmo-section {
+  background: url('https://greenmart.asdesignsgalaxy.com/assets/images/Background/Deals.jpg') center/cover no-repeat;
+ 
+}
+
+.cosmo-top-text {
+  color: orange;
+  font-style: italic;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.cosmo-heading {
+  color: #1f5d2f;
+  font-weight: 800;
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.cosmo-desc {
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.cosmo-number {
+  font-size: 36px;
+  font-weight: 800;
+  color: orange;
+}
+
+.cosmo-label {
+  font-size: 13px;
+  color: #1f5d2f;
+}
+
+.cosmo-colon {
+  font-size: 36px;
+  font-weight: bold;
+  color: orange;
+  margin-top: 6px;
+}
+
+.cosmo-btn {
+  background: orange;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+.services-top-text {
+  color: orange;
+  font-style: italic;
+  font-weight: 500;
+  
+  margin-top: 0;
+}
+
+.services-heading {
+  color: #1f5d2f;
+  font-weight: 800;
+  margin-top: 0;
+}
+
+.services-card {
+  border-radius: 1px solid;
+  padding: 30px 20px;
+  width: 100%;
+  height: auto;
+  overflow:visible;
+}
+
+.services-icon-circle {
+  width: 110px;
+  height: 110px;
+  background: #f2f4f7;
+  border-radius: 50%;
+  line-height: 110px;
+}
+
+.services-icon {
+  font-size: 38px;
+  color: #1f5d2f;
+}
+
+.services-title {
+  color: #1f5d2f;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.services-text {
+  color: #6c757d;
+  font-size: 15px;
+}
+
+.services-btn {
+  background-color: var(--primary);
+  color: white;
+  padding: 10px 26px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+.testimonials-section {
+  
+
+  min-height: 550px;   /* optional */
+  padding: 70px 0;
+
+
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('https://greenmart.asdesignsgalaxy.com/assets/images/Background/Testimonials.jpg') center/cover no-repeat;
+}
+
+.testi-top-text {
+  color: rgb(241, 155, 6);
+  font-style: italic;
+}
+
+.testi-heading {
+  color: white;
+  font-weight: 800;
+}
+
+.testi-card {
+  border-radius: 10px;
+  position: relative;
+ 
+}
+
+.testi-img {
+  border: 3px solid #ffa500;
+}
+
+.testi-stars i {
+  color: orange;
+}
+
+.testi-text {
+  font-size: 14px;
+  color: #555;
+  margin: 15px 0;
+}
+
+.testi-name {
+  color: #1f5d2f;
+  font-weight: 700;
+}
+
+.testi-role {
+  color: orange;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.testi-quote-left {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-size: 60px;
+  color: orange;
+}
+
+.testi-quote-right {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  font-size: 60px;
+  color: orange;
+}
+.team-section {
+ 
+  background: #f8f9fa;
+  
+}
+
+.team-top-text {
+  color: orange;
+  font-style: italic;
+}
+
+.team-heading {
+  color: #1f5d2f;
+  font-weight: 800;
+}
+
+.team-card {
+  border-radius: 12px;
+  overflow: hidden;
+ margin-top: -10PX;
+}
+
+.team-card img {
+  height: 260px;
+  object-fit: cover;
+  width: 235PX;
+}
+
+.team-name {
+  color: #1f5d2f;
+  font-weight: 700;
+}
+
+.team-role {
+  color: orange;
+  font-style: italic;
+  margin-bottom: 0;
+}
+.sale-section {
+  background-image: url("https://greenmart.asdesignsgalaxy.com/assets/images/Background/Banner.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+  color: #fff;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.sale-tag {
+  color: #ffa500;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  
+}
+
+.sale-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 15px 0;
+  line-height: 1.3;
+}
+
+.sale-text {
+  font-size: 15px;
+  margin-bottom: 15px;
+  max-width: 500px;
+}
+
+.sale-support {
+  color: #ffa500;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.sale-btn {
+  background-color: #ff8c00;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.sale-btn:hover {
+  background-color: #e67600;
+  color: #fff;
+}
+.blog2-section {
+  background-color: #f5f7f8;
+  padding: 70px 0;
+  margin-top: 0;
+}
+
+.blog2-subtitle {
+  color: #ff8c00;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: -10px;
+ 
+}
+
+.blog2-title {
+  color: #1f5d2b;
+  font-weight: 700;
+  margin-top: 5px;
+  margin-top: -5px;
+}
+
+.blog2-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(222, 13, 13, 0.08);
+height: auto;
+margin-top: 0;
+}
+
+.blog2-img {
+  position: relative;
+}
+
+.blog2-img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.blog2-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ff8c00;
+  color: #fff;
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.blog2-content {
+  padding: 20px;
+}
+
+.blog2-meta {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.blog2-heading {
+  color: #1f5d2b;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.blog2-desc {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* Newsletter */
+.newsletter-section {
+  background-image: url("https://greenmart.asdesignsgalaxy.com/assets/images/Background/Newsletter.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 40px 0;
+  color: #fff;
+  height: auto;
+}
+
+.newsletter-title {
+  font-weight: 700;
+}
+
+.newsletter-form input {
+  width: 100%;
+  max-width: 380px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.newsletter-form button {
+  background: #ff9800;
+  border: none;
+  padding: 10px 20px;
+  color: #fff;
+  border-radius: 6px;
+  margin-left: 5px;
+}
+
+/* Footer */
+.footer-section {
+  background-image: url("https://greenmart.asdesignsgalaxy.com/assets/images/Background/Footer.jpg");
+  color: #fff;
+  padding: 60px 0;
+  height: auto;
+}
+
+.footer-logo {
+  color: #ff9800;
+  font-weight: 700;
+}
+
+.footer-title {
+  border-bottom: 2px solid #ff9800;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 4px;
+  border: none;
+}
+
+.footer-btn {
+  margin-top: 10px;
+  background: #ff9800;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.footer-section span {
+  color: #ff9800;
+}
+
+/* Bottom */
+.footer-bottom {
+  background: #ff9800;
+  color: #fff;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+}
